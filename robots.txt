@@ -1,0 +1,43 @@
+# Deterministically compiled by open-contract-verifier check-legal
+# Overlay Version: 2026.12.28
+# Notice Safe-Harbor Paths remain readable under Section 2 ([CLAUSE_1]).
+
+User-agent: Claude-SearchBot
+Allow: /LEGAL_CONTRACT.md$
+Allow: /LEGAL_CONTRACT.txt$
+Allow: /robots.txt$
+Allow: /ai.txt$
+Allow: /.well-known/tdmrep.json$
+Disallow: /
+
+User-agent: Claude-User
+Allow: /LEGAL_CONTRACT.md$
+Allow: /LEGAL_CONTRACT.txt$
+Allow: /robots.txt$
+Allow: /ai.txt$
+Allow: /.well-known/tdmrep.json$
+Disallow: /
+
+User-agent: Claude-Web
+Allow: /LEGAL_CONTRACT.md$
+Allow: /LEGAL_CONTRACT.txt$
+Allow: /robots.txt$
+Allow: /ai.txt$
+Allow: /.well-known/tdmrep.json$
+Disallow: /
+
+User-agent: ClaudeBot
+Allow: /LEGAL_CONTRACT.md$
+Allow: /LEGAL_CONTRACT.txt$
+Allow: /robots.txt$
+Allow: /ai.txt$
+Allow: /.well-known/tdmrep.json$
+Disallow: /
+
+User-agent: anthropic-ai
+Allow: /LEGAL_CONTRACT.md$
+Allow: /LEGAL_CONTRACT.txt$
+Allow: /robots.txt$
+Allow: /ai.txt$
+Allow: /.well-known/tdmrep.json$
+Disallow: /

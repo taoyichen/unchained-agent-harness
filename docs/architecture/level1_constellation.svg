@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 1488" width="980" height="1488" role="img" aria-labelledby="svg-title-level1-constellation" aria-describedby="svg-description-level1-constellation">
+  <title id="svg-title-level1-constellation">Level 0 / Level 1 Global Black-Box Constellation &amp; Quotient Shells</title>
+  <desc id="svg-description-level1-constellation">Zoomed-out view of 11 composite black-box subsystems connected strictly by closed ITU-T ASN.1 contracts.</desc>
+  <rect x="0" y="0" width="980" height="1488" fill="#0B132B"/>
+  <text x="28" y="42" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700">Level 0 / Level 1 Global Black-Box Constellation &amp; Quotient Shells</text>
+  <text x="28" y="70" fill="#E0FBFC" font-family="system-ui, -apple-system, sans-serif" font-size="14">Zoomed-out view of 11 composite black-box subsystems connected strictly by closed ITU-T ASN.1 contracts.</text>
+  <rect x="28" y="92" width="924" height="68" rx="8" ry="8" fill="#1C2541" stroke="#6FFFE9" stroke-width="2"/>
+  <text x="46" y="120" fill="#FFFFFF" font-family="monospace" font-size="15" font-weight="700">L1_ExternalClient — Human &amp; Assistive Client Browser (Passkey WebCrypto + Local PKCS#10 CSR Signer)</text>
+  <text x="46" y="144" fill="#E0FBFC" font-family="system-ui, -apple-system, sans-serif" font-size="13">Repository: external-client-browser · Internal L2 Black Boxes: 1</text>
+  <rect x="28" y="176" width="924" height="68" rx="8" ry="8" fill="#1C2541" stroke="#6FFFE9" stroke-width="2"/>
+  <text x="46" y="204" fill="#FFFFFF" font-family="monospace" font-size="15" font-weight="700">L1_OfflinePki — Air-Gapped Offline Root CA &amp; Post-Quantum Backup Decryption Keystores</text>
+  <text x="46" y="228" fill="#E0FBFC" font-family="system-ui, -apple-system, sans-serif" font-size="13">Repository: offline-hardware-keystore · Internal L2 Black Boxes: 2</text>
+  <rect x="28" y="260" width="924" height="68" rx="8" ry="8" fill="#1C2541" stroke="#6FFFE9" stroke-width="2"/>
+  <text x="46" y="288" fill="#FFFFFF" font-family="monospace" font-size="15" font-weight="700">L1_ExternalAdversary — Untrusted Network &amp; Disqualified Enclosure Crawlers</text>
+  <text x="46" y="312" fill="#E0FBFC" font-family="system-ui, -apple-system, sans-serif" font-size="13">Repository: external-untrusted-network · Internal L2 Black Boxes: 1</text>
+  <rect x="28" y="344" width="924" height="68" rx="8" ry="8" fill="#1C2541" stroke="#6FFFE9" stroke-width="2"/>
+  <text x="46" y="372" fill="#FFFFFF" font-family="monospace" font-size="15" font-weight="700">L1_ExternalRunpod — Third-Party GPU Cloud Control API</text>
+  <text x="46" y="396" fill="#E0FBFC" font-family="system-ui, -apple-system, sans-serif" font-size="13">Repository: external-gpu-cloud-control-api · Internal L2 Black Boxes: 1</text>
+  <rect x="28" y="428" width="924" height="68" rx="8" ry="8" fill="#1C2541" stroke="#6FFFE9" stroke-width="2"/>
+  <text x="46" y="456" fill="#FFFFFF" font-family="monospace" font-size="15" font-weight="700">L1_ExternalInternet — Authorized Git Hosts, SSH Targets, Encrypted Cloud Archive &amp; Public Web</text>
+  <text x="46" y="480" fill="#E0FBFC" font-family="system-ui, -apple-system, sans-serif" font-size="13">Repository: external-internet-endpoints · Internal L2 Black Boxes: 1</text>
+  <rect x="28" y="512" width="924" height="68" rx="8" ry="8" fill="#1C2541" stroke="#6FFFE9" stroke-width="2"/>
+  <text x="46" y="540" fill="#FFFFFF" font-family="monospace" font-size="15" font-weight="700">L1_PeerTower — Peer Cell-Tower Appliance (Dual-Tower Hostile-Network Replica)</text>
+  <text x="46" y="564" fill="#E0FBFC" font-family="system-ui, -apple-system, sans-serif" font-size="13">Repository: cell-tower-chassis · Internal L2 Black Boxes: 1</text>
+  <rect x="28" y="596" width="924" height="68" rx="8" ry="8" fill="#1C2541" stroke="#6FFFE9" stroke-width="2"/>
+  <text x="46" y="624" fill="#FFFFFF" font-family="monospace" font-size="15" font-weight="700">L1_OpenResearchPerimeter — Repo 1: open-research-perimeter (Z3 Deontic Contract &amp; HTTP 451 Feed)</text>
+  <text x="46" y="648" fill="#E0FBFC" font-family="system-ui, -apple-system, sans-serif" font-size="13">Repository: open-research-perimeter · Internal L2 Black Boxes: 1</text>
+  <rect x="28" y="680" width="924" height="68" rx="8" ry="8" fill="#1C2541" stroke="#6FFFE9" stroke-width="2"/>
+  <text x="46" y="708" fill="#FFFFFF" font-family="monospace" font-size="15" font-weight="700">L1_CellTowerAppliance — Composite Box A: Cell-Tower Appliance (Chassis + RAM Lease Broker + BEAM/Python Kernels)</text>
+  <text x="46" y="732" fill="#E0FBFC" font-family="system-ui, -apple-system, sans-serif" font-size="13">Repository: cell-tower-chassis · Internal L2 Black Boxes: 8</text>
+  <rect x="28" y="764" width="924" height="68" rx="8" ry="8" fill="#1C2541" stroke="#6FFFE9" stroke-width="2"/>
+  <text x="46" y="792" fill="#FFFFFF" font-family="monospace" font-size="15" font-weight="700">L1_PluginEcosystem — Composite Box B: Zero-DDL Closed-Contract Plugin Ecosystem</text>
+  <text x="46" y="816" fill="#E0FBFC" font-family="system-ui, -apple-system, sans-serif" font-size="13">Repository: mainframe-plugin-template · Internal L2 Black Boxes: 3</text>
+  <rect x="28" y="848" width="924" height="68" rx="8" ry="8" fill="#1C2541" stroke="#6FFFE9" stroke-width="2"/>
+  <text x="46" y="876" fill="#FFFFFF" font-family="monospace" font-size="15" font-weight="700">L1_SqlStorageSubsystem — Composite Box C: Swappable Nine-Table ANSI-92 SQL Storage &amp; Post-Quantum Diode</text>
+  <text x="46" y="900" fill="#E0FBFC" font-family="system-ui, -apple-system, sans-serif" font-size="13">Repository: cell-tower-sql-storage · Internal L2 Black Boxes: 4</text>
+  <rect x="28" y="932" width="924" height="68" rx="8" ry="8" fill="#1C2541" stroke="#6FFFE9" stroke-width="2"/>
+  <text x="46" y="960" fill="#FFFFFF" font-family="monospace" font-size="15" font-weight="700">L1_GlassBoxAgentPod — Composite Box D: Repo 5 gemma4-harness (9-Node Non-Root Glass-Box GPU Agent Pod)</text>
+  <text x="46" y="984" fill="#E0FBFC" font-family="system-ui, -apple-system, sans-serif" font-size="13">Repository: gemma4-harness · Internal L2 Black Boxes: 12</text>
+  <text x="28" y="1028" fill="#6FFFE9" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">Verified Closed-Contract Wires (AST Shannon Bit Capacities)</text>
+  <text x="36" y="1054" fill="#FFFFFF" font-family="monospace" font-size="13">L1_CellTowerAppliance -&gt; L1_ExternalRunpod : ComputeLeaseProvisionPacket (2104.5b)</text>
+  <text x="36" y="1078" fill="#FFFFFF" font-family="monospace" font-size="13">L1_CellTowerAppliance -&gt; L1_PeerTower : DualTowerHlcReplicationFrameClosed (68179.2b)</text>
+  <text x="36" y="1102" fill="#FFFFFF" font-family="monospace" font-size="13">L1_CellTowerAppliance -&gt; L1_PluginEcosystem : ClosedDomainRecordV2 (1328.6b)</text>
+  <text x="36" y="1126" fill="#FFFFFF" font-family="monospace" font-size="13">L1_CellTowerAppliance -&gt; L1_SqlStorageSubsystem : DualTowerHlcReplicationFrameClosed (68179.2b)</text>
+  <text x="36" y="1150" fill="#FFFFFF" font-family="monospace" font-size="13">L1_ExternalAdversary -&gt; L1_CellTowerAppliance : PerimeterCheckPacket (35.6b)</text>
+  <text x="36" y="1174" fill="#FFFFFF" font-family="monospace" font-size="13">L1_ExternalAdversary -&gt; L1_GlassBoxAgentPod : PerimeterCheckPacket (35.6b)</text>
+  <text x="36" y="1198" fill="#FFFFFF" font-family="monospace" font-size="13">L1_ExternalClient -&gt; L1_CellTowerAppliance : ComputeLeaseProvisionPacket (2104.5b) / VaultPasskeyCiphertextEnvelope (66785.6b)</text>
+  <text x="36" y="1222" fill="#FFFFFF" font-family="monospace" font-size="13">L1_ExternalClient -&gt; L1_GlassBoxAgentPod : SignedCaFalseServerAuthLeafPacket (20.5b) / DirectMtlsWorkloadHydrationClosed (81920.0b) / GlassBoxAgentRpcPacketClosed (131584.0b)</text>
+  <text x="36" y="1246" fill="#FFFFFF" font-family="monospace" font-size="13">L1_ExternalInternet -&gt; L1_CellTowerAppliance : SlotControlSignalPacket (4.0b)</text>
+  <text x="36" y="1270" fill="#FFFFFF" font-family="monospace" font-size="13">L1_ExternalRunpod -&gt; L1_GlassBoxAgentPod : PodContainerLaunchPacketClosed (60.5b)</text>
+  <text x="36" y="1294" fill="#FFFFFF" font-family="monospace" font-size="13">L1_GlassBoxAgentPod -&gt; L1_CellTowerAppliance : SinglePodLeaseReleaseWebhookClosed (6.0b)</text>
+  <text x="36" y="1318" fill="#FFFFFF" font-family="monospace" font-size="13">L1_GlassBoxAgentPod -&gt; L1_ExternalClient : PodPublicPkcs10CsrPacket (1056.0b)</text>
+  <text x="36" y="1342" fill="#FFFFFF" font-family="monospace" font-size="13">L1_GlassBoxAgentPod -&gt; L1_ExternalInternet : DirectMtlsWorkloadHydrationClosed (81920.0b) / PostQuantumAgeBackupEnvelope (131104.0b) / GlassBoxAgentRpcPacketClosed (131584.0b)</text>
+  <text x="36" y="1366" fill="#FFFFFF" font-family="monospace" font-size="13">L1_OpenResearchPerimeter -&gt; L1_CellTowerAppliance : PerimeterCheckPacket (35.6b)</text>
+  <text x="36" y="1390" fill="#FFFFFF" font-family="monospace" font-size="13">L1_OpenResearchPerimeter -&gt; L1_GlassBoxAgentPod : PerimeterCheckPacket (35.6b)</text>
+  <text x="36" y="1414" fill="#FFFFFF" font-family="monospace" font-size="13">L1_PeerTower -&gt; L1_CellTowerAppliance : DualTowerHlcReplicationFrameClosed (68179.2b)</text>
+  <text x="36" y="1438" fill="#FFFFFF" font-family="monospace" font-size="13">L1_SqlStorageSubsystem -&gt; L1_ExternalInternet : PostQuantumAgeBackupEnvelope (131104.0b)</text>
+</svg>

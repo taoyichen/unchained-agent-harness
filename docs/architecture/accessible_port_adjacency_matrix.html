@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verified 35-Node Closed-Contract Black-Box Port Adjacency Matrix</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+    }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #0B132B;
+      color: #FFFFFF;
+      line-height: 1.5;
+      margin: 0;
+      padding: 1.25rem;
+    }
+    .skip-link {
+      display: inline-flex;
+      align-items: center;
+      min-width: 48px;
+      min-height: 48px;
+      padding: 0.5rem 1rem;
+      background: #6FFFE9;
+      color: #0B132B;
+      font-weight: 700;
+      border-radius: 6px;
+      text-decoration: underline;
+    }
+    .skip-link:focus-visible {
+      outline: 3px solid #FFFFFF;
+      outline-offset: 3px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1rem;
+    }
+    caption {
+      text-align: left;
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+      color: #6FFFE9;
+    }
+    th, td {
+      border: 1px solid #5BC0BE;
+      padding: 0.65rem;
+      text-align: left;
+      vertical-align: top;
+    }
+    thead th {
+      background: #1C2541;
+      color: #FFFFFF;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <h1>Verified Closed-Contract Black-Box Architecture &amp; Port Adjacency Matrix</h1>
+  </header>
+  <main id="main-content" tabindex="-1">
+    <section aria-labelledby="matrix-heading">
+      <h2 id="matrix-heading">Complete 35-Node Black-Box Port &amp; Secret-Isolation Table</h2>
+      <table>
+        <caption>Every L2 black-box node, its L1 composite shell, swappable equivalence class, closed ASN.1 input/output wires with AST-computed Shannon bit capacities, and Microsoft Z3-verified forbidden secret boundaries.</caption>
+        <thead>
+          <tr>
+            <th scope="col">Black-Box Node Identifier</th>
+            <th scope="col">Parent L1 Composite</th>
+            <th scope="col">Swappable Group</th>
+            <th scope="col">Privilege Ring</th>
+            <th scope="col">Accepted Closed Input Contracts</th>
+            <th scope="col">Emitted Closed Output Contracts</th>
+            <th scope="col">Z3-Verified Forbidden Secrets</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr><th scope="row"><code>EXT_ClientBrowser_PasskeyOrigin</code></th><td><code>L1_ExternalClient</code></td><td><code>—</code></td><td>Client Browser WebCrypto</td><td><code>PodPublicPkcs10CsrPacket (1056.0b)</code></td><td><code>ComputeLeaseProvisionPacket (2104.5b), SignedCaFalseServerAuthLeafPacket (20.5b), DirectMtlsWorkloadHydrationClosed (81920.0b), GlassBoxAgentRpcPacketClosed (131584.0b), VaultPasskeyCiphertextEnvelope (66785.6b)</code></td><td><code>OfflineAgePqPrivateKey, RootCaSigningPrivateKey</code></td></tr>
+        <tr><th scope="row"><code>EXT_ExcludedCrawler_Anthropic</code></th><td><code>L1_ExternalAdversary</code></td><td><code>—</code></td><td>Untrusted Public Internet</td><td><code>—</code></td><td><code>PerimeterCheckPacket (35.6b)</code></td><td><code>MasterRunpodApiKey, OfflineAgePqPrivateKey, PasskeyPrfWrappingKey, PodServerOnlyIssuerKey, RcloneEncryptedArchiveToken, RootCaSigningPrivateKey, WorkloadRuntimeSecrets</code></td></tr>
+        <tr><th scope="row"><code>EXT_Git_Ssh_CloudDrive_Web</code></th><td><code>L1_ExternalInternet</code></td><td><code>—</code></td><td>External Remote Endpoints</td><td><code>DirectMtlsWorkloadHydrationClosed (81920.0b), PostQuantumAgeBackupEnvelope (131104.0b), GlassBoxAgentRpcPacketClosed (131584.0b)</code></td><td><code>SlotControlSignalPacket (4.0b)</code></td><td><code>MasterRunpodApiKey, OfflineAgePqPrivateKey, PasskeyPrfWrappingKey, PodServerOnlyIssuerKey, RootCaSigningPrivateKey</code></td></tr>
+        <tr><th scope="row"><code>EXT_OfflineLocalAgePqKeystore</code></th><td><code>L1_OfflinePki</code></td><td><code>—</code></td><td>Offline Local Decryption Only</td><td><code>—</code></td><td><code>—</code></td><td><code>—</code></td></tr>
+        <tr><th scope="row"><code>EXT_OfflineRootCaKeystore</code></th><td><code>L1_OfflinePki</code></td><td><code>—</code></td><td>Air-Gapped Offline Hardware</td><td><code>—</code></td><td><code>—</code></td><td><code>—</code></td></tr>
+        <tr><th scope="row"><code>EXT_PeerCellTower</code></th><td><code>L1_PeerTower</code></td><td><code>—</code></td><td>Unprivileged Peer Service</td><td><code>DualTowerHlcReplicationFrameClosed (68179.2b)</code></td><td><code>DualTowerHlcReplicationFrameClosed (68179.2b)</code></td><td><code>MasterRunpodApiKey, OfflineAgePqPrivateKey, PasskeyPrfWrappingKey, PodServerOnlyIssuerKey, RcloneEncryptedArchiveToken, RootCaSigningPrivateKey, WorkloadRuntimeSecrets</code></td></tr>
+        <tr><th scope="row"><code>EXT_RunpodCloudApi</code></th><td><code>L1_ExternalRunpod</code></td><td><code>—</code></td><td>Third-Party Cloud Control API</td><td><code>ComputeLeaseProvisionPacket (2104.5b)</code></td><td><code>PodContainerLaunchPacketClosed (60.5b)</code></td><td><code>OfflineAgePqPrivateKey, PasskeyPrfWrappingKey, PodServerOnlyIssuerKey, RcloneEncryptedArchiveToken, RootCaSigningPrivateKey, WorkloadRuntimeSecrets</code></td></tr>
+        <tr><th scope="row"><code>K1_Tier1DeclarativePlugin_V1</code></th><td><code>L1_PluginEcosystem</code></td><td><code>optional_plugin</code></td><td>Zero-Code Declarative Schema</td><td><code>ClosedDomainRecordV2 (1328.6b)</code></td><td><code>—</code></td><td><code>MasterRunpodApiKey, PasskeyPrfWrappingKey, PodServerOnlyIssuerKey, WorkloadRuntimeSecrets</code></td></tr>
+        <tr><th scope="row"><code>K2_Tier2PolyglotSocketPlugin_V2</code></th><td><code>L1_PluginEcosystem</code></td><td><code>optional_plugin</code></td><td>Sandboxed Plugin User (0 DB Credentials)</td><td><code>ClosedDomainRecordV2 (1328.6b)</code></td><td><code>—</code></td><td><code>MasterRunpodApiKey, PasskeyPrfWrappingKey, PodServerOnlyIssuerKey, WorkloadRuntimeSecrets</code></td></tr>
+        <tr><th scope="row"><code>K3_DormantCollectionVaultViewer</code></th><td><code>L1_PluginEcosystem</code></td><td><code>—</code></td><td>Read/Export Fallback View</td><td><code>ClosedDomainRecordV2 (1328.6b)</code></td><td><code>—</code></td><td><code>MasterRunpodApiKey, PasskeyPrfWrappingKey, PodServerOnlyIssuerKey, WorkloadRuntimeSecrets</code></td></tr>
+        <tr><th scope="row"><code>P1_PodCsrAndRamTlsKeygen</code></th><td><code>L1_GlassBoxAgentPod</code></td><td><code>—</code></td><td>Pod UID 1000 /run/pod-tls 0400</td><td><code>SignedCaFalseServerAuthLeafPacket (20.5b)</code></td><td><code>PodPublicPkcs10CsrPacket (1056.0b), SignedCaFalseServerAuthLeafPacket (20.5b)</code></td><td><code>MasterRunpodApiKey, PasskeyPrfWrappingKey, PodServerOnlyIssuerKey, RootCaSigningPrivateKey, WorkloadRuntimeSecrets</code></td></tr>
+        <tr><th scope="row"><code>P2_PodMutualTlsAndHttp451Nginx</code></th><td><code>L1_GlassBoxAgentPod</code></td><td><code>—</code></td><td>Pod UID 1000 Edge Proxy</td><td><code>PerimeterCheckPacket (35.6b), SignedCaFalseServerAuthLeafPacket (20.5b), GlassBoxAgentRpcPacketClosed (131584.0b)</code></td><td><code>GlassBoxAgentRpcPacketClosed (131584.0b), InferenceSlotsScalarTelemetryClosed (42.4b)</code></td><td><code>MasterRunpodApiKey, PasskeyPrfWrappingKey, PodServerOnlyIssuerKey, RootCaSigningPrivateKey</code></td></tr>
+        <tr><th scope="row"><code>P3_DirectMtlsWorkloadSecretBroker</code></th><td><code>L1_GlassBoxAgentPod</code></td><td><code>—</code></td><td>Pod UID 1000 /dev/shm 0600</td><td><code>DirectMtlsWorkloadHydrationClosed (81920.0b), GlassBoxAgentRpcPacketClosed (131584.0b), SlotControlSignalPacket (4.0b)</code></td><td><code>DirectMtlsWorkloadHydrationClosed (81920.0b)</code></td><td><code>MasterRunpodApiKey, PasskeyPrfWrappingKey, PodServerOnlyIssuerKey, RootCaSigningPrivateKey</code></td></tr>
+        <tr><th scope="row"><code>P4_ZeroPrivLeaseMonitorAndExitSync</code></th><td><code>L1_GlassBoxAgentPod</code></td><td><code>—</code></td><td>Pod UID 1000 Lease Monitor</td><td><code>PodContainerLaunchPacketClosed (60.5b), InferenceSlotsScalarTelemetryClosed (42.4b)</code></td><td><code>SinglePodLeaseReleaseWebhookClosed (6.0b), SlotControlSignalPacket (4.0b), PostQuantumAgeBackupEnvelope (131104.0b)</code></td><td><code>MasterRunpodApiKey, PasskeyPrfWrappingKey, PodServerOnlyIssuerKey, RootCaSigningPrivateKey, WorkloadRuntimeSecrets</code></td></tr>
+        <tr><th scope="row"><code>P5A_GlassBoxUi_OpenWebUI</code></th><td><code>L1_GlassBoxAgentPod</code></td><td><code>swap_pod_agent_harness</code></td><td>Pod UID 1000 Web Harness</td><td><code>GlassBoxAgentRpcPacketClosed (131584.0b)</code></td><td><code>SlotControlSignalPacket (4.0b), GlassBoxAgentRpcPacketClosed (131584.0b)</code></td><td><code>MasterRunpodApiKey, PasskeyPrfWrappingKey, PodServerOnlyIssuerKey, RootCaSigningPrivateKey</code></td></tr>
+        <tr><th scope="row"><code>P5B_AltAgentHarness_Headless</code></th><td><code>L1_GlassBoxAgentPod</code></td><td><code>swap_pod_agent_harness</code></td><td>Pod UID 1000 Headless Harness</td><td><code>GlassBoxAgentRpcPacketClosed (131584.0b)</code></td><td><code>SlotControlSignalPacket (4.0b), GlassBoxAgentRpcPacketClosed (131584.0b)</code></td><td><code>MasterRunpodApiKey, PasskeyPrfWrappingKey, PodServerOnlyIssuerKey, RootCaSigningPrivateKey</code></td></tr>
+        <tr><th scope="row"><code>P6A_InferenceAlu_LlamaServer</code></th><td><code>L1_GlassBoxAgentPod</code></td><td><code>swap_pod_inference_engine</code></td><td>Pod UID 1000 GPU Engine</td><td><code>PodContainerLaunchPacketClosed (60.5b), InferenceSlotsScalarTelemetryClosed (42.4b), GlassBoxAgentRpcPacketClosed (131584.0b)</code></td><td><code>InferenceSlotsScalarTelemetryClosed (42.4b)</code></td><td><code>MasterRunpodApiKey, PasskeyPrfWrappingKey, PodServerOnlyIssuerKey, RootCaSigningPrivateKey</code></td></tr>
+        <tr><th scope="row"><code>P6B_InferenceAlu_vLLM</code></th><td><code>L1_GlassBoxAgentPod</code></td><td><code>swap_pod_inference_engine</code></td><td>Pod UID 1000 GPU Engine</td><td><code>PodContainerLaunchPacketClosed (60.5b), InferenceSlotsScalarTelemetryClosed (42.4b), GlassBoxAgentRpcPacketClosed (131584.0b)</code></td><td><code>InferenceSlotsScalarTelemetryClosed (42.4b)</code></td><td><code>MasterRunpodApiKey, PasskeyPrfWrappingKey, PodServerOnlyIssuerKey, RootCaSigningPrivateKey</code></td></tr>
+        <tr><th scope="row"><code>P7_WorkspaceSandbox_OpenTerminal</code></th><td><code>L1_GlassBoxAgentPod</code></td><td><code>—</code></td><td>Pod UID 1000 Workspace</td><td><code>GlassBoxAgentRpcPacketClosed (131584.0b)</code></td><td><code>GlassBoxAgentRpcPacketClosed (131584.0b)</code></td><td><code>MasterRunpodApiKey, PasskeyPrfWrappingKey, PodServerOnlyIssuerKey, RootCaSigningPrivateKey</code></td></tr>
+        <tr><th scope="row"><code>P8_DynamicMcpBus_Mcpo</code></th><td><code>L1_GlassBoxAgentPod</code></td><td><code>—</code></td><td>Pod UID 1000 Private MCP Bus</td><td><code>GlassBoxAgentRpcPacketClosed (131584.0b)</code></td><td><code>GlassBoxAgentRpcPacketClosed (131584.0b)</code></td><td><code>MasterRunpodApiKey, PasskeyPrfWrappingKey, PodServerOnlyIssuerKey, RootCaSigningPrivateKey</code></td></tr>
+        <tr><th scope="row"><code>P9A_WebSearch_Ddgs</code></th><td><code>L1_GlassBoxAgentPod</code></td><td><code>swap_pod_web_search</code></td><td>Pod UID 1000 Zero-Secret Search</td><td><code>GlassBoxAgentRpcPacketClosed (131584.0b)</code></td><td><code>—</code></td><td><code>MasterRunpodApiKey, PasskeyPrfWrappingKey, PodServerOnlyIssuerKey, RootCaSigningPrivateKey</code></td></tr>
+        <tr><th scope="row"><code>P9B_WebSearch_Searxng</code></th><td><code>L1_GlassBoxAgentPod</code></td><td><code>swap_pod_web_search</code></td><td>Pod UID 1000 Zero-Secret Search</td><td><code>GlassBoxAgentRpcPacketClosed (131584.0b)</code></td><td><code>—</code></td><td><code>MasterRunpodApiKey, PasskeyPrfWrappingKey, PodServerOnlyIssuerKey, RootCaSigningPrivateKey</code></td></tr>
+        <tr><th scope="row"><code>R1_LegalRuleMlAndOverlayFeed</code></th><td><code>L1_OpenResearchPerimeter</code></td><td><code>—</code></td><td>Unprivileged Static Rules</td><td><code>—</code></td><td><code>PerimeterCheckPacket (35.6b)</code></td><td><code>MasterRunpodApiKey, PasskeyPrfWrappingKey, PodServerOnlyIssuerKey, WorkloadRuntimeSecrets</code></td></tr>
+        <tr><th scope="row"><code>S1A_SqlEngine_PostgreSQL19</code></th><td><code>L1_SqlStorageSubsystem</code></td><td><code>swap_sql_storage_engine</code></td><td>NOSUPERUSER Database Role</td><td><code>DualTowerHlcReplicationFrameClosed (68179.2b)</code></td><td><code>PostQuantumAgeBackupEnvelope (131104.0b)</code></td><td><code>MasterRunpodApiKey, PasskeyPrfWrappingKey, PodServerOnlyIssuerKey, RcloneEncryptedArchiveToken, WorkloadRuntimeSecrets</code></td></tr>
+        <tr><th scope="row"><code>S1B_SqlEngine_SQLite3Wal</code></th><td><code>L1_SqlStorageSubsystem</code></td><td><code>swap_sql_storage_engine</code></td><td>Unprivileged Local File</td><td><code>DualTowerHlcReplicationFrameClosed (68179.2b)</code></td><td><code>PostQuantumAgeBackupEnvelope (131104.0b)</code></td><td><code>MasterRunpodApiKey, PasskeyPrfWrappingKey, PodServerOnlyIssuerKey, RcloneEncryptedArchiveToken, WorkloadRuntimeSecrets</code></td></tr>
+        <tr><th scope="row"><code>S1C_SqlEngine_IbmDb2Odbc</code></th><td><code>L1_SqlStorageSubsystem</code></td><td><code>swap_sql_storage_engine</code></td><td>Unprivileged ODBC Session</td><td><code>DualTowerHlcReplicationFrameClosed (68179.2b)</code></td><td><code>PostQuantumAgeBackupEnvelope (131104.0b)</code></td><td><code>MasterRunpodApiKey, PasskeyPrfWrappingKey, PodServerOnlyIssuerKey, RcloneEncryptedArchiveToken, WorkloadRuntimeSecrets</code></td></tr>
+        <tr><th scope="row"><code>S3_PostQuantumAgeBackupDiode</code></th><td><code>L1_SqlStorageSubsystem</code></td><td><code>—</code></td><td>Public-Recipient Encryption Diode</td><td><code>PostQuantumAgeBackupEnvelope (131104.0b)</code></td><td><code>PostQuantumAgeBackupEnvelope (131104.0b)</code></td><td><code>MasterRunpodApiKey, OfflineAgePqPrivateKey, PasskeyPrfWrappingKey, WorkloadRuntimeSecrets</code></td></tr>
+        <tr><th scope="row"><code>T0_Layer0ImmutableWatchdog</code></th><td><code>L1_CellTowerAppliance</code></td><td><code>—</code></td><td>Kernel-Immutable Watchdog</td><td><code>—</code></td><td><code>SlotControlSignalPacket (4.0b)</code></td><td><code>MasterRunpodApiKey, PasskeyPrfWrappingKey, PodServerOnlyIssuerKey, WorkloadRuntimeSecrets</code></td></tr>
+        <tr><th scope="row"><code>T1_MutualTlsAndHttp451Nginx</code></th><td><code>L1_CellTowerAppliance</code></td><td><code>—</code></td><td>Unprivileged Edge Proxy</td><td><code>PerimeterCheckPacket (35.6b), VaultPasskeyCiphertextEnvelope (66785.6b)</code></td><td><code>VaultPasskeyCiphertextEnvelope (66785.6b)</code></td><td><code>MasterRunpodApiKey, PasskeyPrfWrappingKey, PodServerOnlyIssuerKey, WorkloadRuntimeSecrets</code></td></tr>
+        <tr><th scope="row"><code>T2_Layer1SignedSlotUpgrader</code></th><td><code>L1_CellTowerAppliance</code></td><td><code>—</code></td><td>Unprivileged Service User</td><td><code>SlotControlSignalPacket (4.0b)</code></td><td><code>SlotControlSignalPacket (4.0b)</code></td><td><code>MasterRunpodApiKey, PasskeyPrfWrappingKey, PodServerOnlyIssuerKey, WorkloadRuntimeSecrets</code></td></tr>
+        <tr><th scope="row"><code>T3_ComputeLeaseBroker_RamOnly</code></th><td><code>L1_CellTowerAppliance</code></td><td><code>—</code></td><td>Isolated Volatile RAM Actor</td><td><code>ComputeLeaseProvisionPacket (2104.5b), SinglePodLeaseReleaseWebhookClosed (6.0b)</code></td><td><code>ComputeLeaseProvisionPacket (2104.5b), ComputeLeaseScalarTelemetryClosed (66.8b)</code></td><td><code>OfflineAgePqPrivateKey, PasskeyPrfWrappingKey, PodServerOnlyIssuerKey, RcloneEncryptedArchiveToken, RootCaSigningPrivateKey, WorkloadRuntimeSecrets</code></td></tr>
+        <tr><th scope="row"><code>T4A_OperationalKernel_BEAM</code></th><td><code>L1_CellTowerAppliance</code></td><td><code>swap_operational_kernel</code></td><td>Unprivileged Operational User</td><td><code>VaultPasskeyCiphertextEnvelope (66785.6b), SlotControlSignalPacket (4.0b), ComputeLeaseScalarTelemetryClosed (66.8b)</code></td><td><code>ClosedDomainRecordV2 (1328.6b), DualTowerHlcReplicationFrameClosed (68179.2b)</code></td><td><code>MasterRunpodApiKey, PasskeyPrfWrappingKey, PodServerOnlyIssuerKey, RcloneEncryptedArchiveToken, WorkloadRuntimeSecrets</code></td></tr>
+        <tr><th scope="row"><code>T4B_OperationalKernel_Python</code></th><td><code>L1_CellTowerAppliance</code></td><td><code>swap_operational_kernel</code></td><td>Unprivileged Operational User</td><td><code>VaultPasskeyCiphertextEnvelope (66785.6b), SlotControlSignalPacket (4.0b), ComputeLeaseScalarTelemetryClosed (66.8b)</code></td><td><code>ClosedDomainRecordV2 (1328.6b), DualTowerHlcReplicationFrameClosed (68179.2b)</code></td><td><code>MasterRunpodApiKey, PasskeyPrfWrappingKey, PodServerOnlyIssuerKey, RcloneEncryptedArchiveToken, WorkloadRuntimeSecrets</code></td></tr>
+        <tr><th scope="row"><code>T5_ClosedContractDataBrokerAndLenses</code></th><td><code>L1_CellTowerAppliance</code></td><td><code>—</code></td><td>Unprivileged Operational User</td><td><code>ClosedDomainRecordV2 (1328.6b)</code></td><td><code>ClosedDomainRecordV2 (1328.6b)</code></td><td><code>MasterRunpodApiKey, PasskeyPrfWrappingKey, PodServerOnlyIssuerKey, WorkloadRuntimeSecrets</code></td></tr>
+        <tr><th scope="row"><code>T6_DualTowerHlcSyncEngine</code></th><td><code>L1_CellTowerAppliance</code></td><td><code>—</code></td><td>Unprivileged Operational User</td><td><code>DualTowerHlcReplicationFrameClosed (68179.2b)</code></td><td><code>DualTowerHlcReplicationFrameClosed (68179.2b)</code></td><td><code>MasterRunpodApiKey, PasskeyPrfWrappingKey, PodServerOnlyIssuerKey, WorkloadRuntimeSecrets</code></td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>

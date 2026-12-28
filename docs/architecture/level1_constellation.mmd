@@ -1,0 +1,29 @@
+flowchart TB
+  L1_ExternalClient["Human & Assistive Client Browser (Passkey WebCrypto + Local PKCS#10 CSR Signer) (1 L2 Black Boxes)"]
+  L1_OfflinePki["Air-Gapped Offline Root CA & Post-Quantum Backup Decryption Keystores (2 L2 Black Boxes)"]
+  L1_ExternalAdversary["Untrusted Network & Disqualified Enclosure Crawlers (1 L2 Black Boxes)"]
+  L1_ExternalRunpod["Third-Party GPU Cloud Control API (1 L2 Black Boxes)"]
+  L1_ExternalInternet["Authorized Git Hosts, SSH Targets, Encrypted Cloud Archive & Public Web (1 L2 Black Boxes)"]
+  L1_PeerTower["Peer Cell-Tower Appliance (Dual-Tower Hostile-Network Replica) (1 L2 Black Boxes)"]
+  L1_OpenResearchPerimeter["Repo 1: open-research-perimeter (Z3 Deontic Contract & HTTP 451 Feed) (1 L2 Black Boxes)"]
+  L1_CellTowerAppliance["Composite Box A: Cell-Tower Appliance (Chassis + RAM Lease Broker + BEAM/Python Kernels) (8 L2 Black Boxes)"]
+  L1_PluginEcosystem["Composite Box B: Zero-DDL Closed-Contract Plugin Ecosystem (3 L2 Black Boxes)"]
+  L1_SqlStorageSubsystem["Composite Box C: Swappable Nine-Table ANSI-92 SQL Storage & Post-Quantum Diode (4 L2 Black Boxes)"]
+  L1_GlassBoxAgentPod["Composite Box D: Repo 5 gemma4-harness (9-Node Non-Root Glass-Box GPU Agent Pod) (12 L2 Black Boxes)"]
+  L1_CellTowerAppliance -->|"ComputeLeaseProvisionPacket (2104.5b)"| L1_ExternalRunpod
+  L1_CellTowerAppliance -->|"DualTowerHlcReplicationFrameClosed (68179.2b)"| L1_PeerTower
+  L1_CellTowerAppliance -->|"ClosedDomainRecordV2 (1328.6b)"| L1_PluginEcosystem
+  L1_CellTowerAppliance -->|"DualTowerHlcReplicationFrameClosed (68179.2b)"| L1_SqlStorageSubsystem
+  L1_ExternalAdversary -->|"PerimeterCheckPacket (35.6b)"| L1_CellTowerAppliance
+  L1_ExternalAdversary -->|"PerimeterCheckPacket (35.6b)"| L1_GlassBoxAgentPod
+  L1_ExternalClient -->|"ComputeLeaseProvisionPacket (2104.5b) / VaultPasskeyCiphertextEnvelope (66785.6b)"| L1_CellTowerAppliance
+  L1_ExternalClient -->|"SignedCaFalseServerAuthLeafPacket (20.5b) / DirectMtlsWorkloadHydrationClosed (81920.0b) / GlassBoxAgentRpcPacketClosed (131584.0b)"| L1_GlassBoxAgentPod
+  L1_ExternalInternet -->|"SlotControlSignalPacket (4.0b)"| L1_CellTowerAppliance
+  L1_ExternalRunpod -->|"PodContainerLaunchPacketClosed (60.5b)"| L1_GlassBoxAgentPod
+  L1_GlassBoxAgentPod -->|"SinglePodLeaseReleaseWebhookClosed (6.0b)"| L1_CellTowerAppliance
+  L1_GlassBoxAgentPod -->|"PodPublicPkcs10CsrPacket (1056.0b)"| L1_ExternalClient
+  L1_GlassBoxAgentPod -->|"DirectMtlsWorkloadHydrationClosed (81920.0b) / PostQuantumAgeBackupEnvelope (131104.0b) / GlassBoxAgentRpcPacketClosed (131584.0b)"| L1_ExternalInternet
+  L1_OpenResearchPerimeter -->|"PerimeterCheckPacket (35.6b)"| L1_CellTowerAppliance
+  L1_OpenResearchPerimeter -->|"PerimeterCheckPacket (35.6b)"| L1_GlassBoxAgentPod
+  L1_PeerTower -->|"DualTowerHlcReplicationFrameClosed (68179.2b)"| L1_CellTowerAppliance
+  L1_SqlStorageSubsystem -->|"PostQuantumAgeBackupEnvelope (131104.0b)"| L1_ExternalInternet

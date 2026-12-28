@@ -1,0 +1,7 @@
+# Open-Research Reciprocity & Anti-Enclosure Machine-Readable Policy
+Contract-URI: /LEGAL_CONTRACT.md
+Overlay-Version: 2026.12.28
+TDM-Reservation: 1 (EU Directive 2019/790 Article 4(3) Reserved Except Under Reciprocal Open Publication)
+Disqualified-Entities: Anthropic, PBC; Bun / Oven-sh (acquired_subsidiary of Anthropic, PBC), Claude Proprietary Model & Agent Family (operated_ai_model_and_agent_system of Anthropic, PBC)
+Disqualified-ASNs: AS399358
+Disqualified-User-Agents: Claude-SearchBot, Claude-User, Claude-Web, ClaudeBot, anthropic-ai

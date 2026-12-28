@@ -1,0 +1,58 @@
+flowchart TB
+  subgraph ZoomedView["Level 2 Zoom-In: Cell-Tower Appliance, Zero-DDL Plugins & Swappable Nine-Table SQL Storage"]
+    K1_Tier1DeclarativePlugin_V1["K1: Tier-1 Declarative Closed-Contract Plugin (0 MB RAM, Version 1 via Lens)"]
+    K2_Tier2PolyglotSocketPlugin_V2["K2: Tier-2 Sandboxed Polyglot Unix-Socket Plugin (ASN.1 DER + 5s Circuit Breaker)"]
+    K3_DormantCollectionVaultViewer["K3: Dormant Closed-Record Collection Vault (/data/ Zero-Plugin Fallback UI)"]
+    S1A_SqlEngine_PostgreSQL19["S1A: PostgreSQL 19 Portable Nine-Table ANSI-92 Storage Engine"]
+    S1B_SqlEngine_SQLite3Wal["S1B: SQLite 3 WAL Portable Nine-Table ANSI-92 Storage Engine"]
+    S1C_SqlEngine_IbmDb2Odbc["S1C: IBM Mainframe DB2 / Enterprise ODBC Nine-Table ANSI-92 Storage Engine"]
+    S3_PostQuantumAgeBackupDiode["S3: Post-Quantum Encrypted Backup Diode (zstd + age ML-KEM-768 + X25519)"]
+    T0_Layer0ImmutableWatchdog["T0: Layer-0 Immutable Boot Watchdog (0555 chattr +i / chflags uchg)"]
+    T1_MutualTlsAndHttp451Nginx["T1: Static Mutual TLS 1.3 & HTTP 451 Edge Router (:443 -) :8000/:8001)"]
+    T2_Layer1SignedSlotUpgrader["T2: Layer-1 Unprivileged OpenSSH Commit-Verified Blue/Green Slot Upgrader"]
+    T3_ComputeLeaseBroker_RamOnly["T3: Isolated RAM-Only Compute Lease Broker (0 SQL Edges, 0 Plugin Edges, 0 TLS Keys)"]
+    T4A_OperationalKernel_BEAM["T4A: Operational Kernel Slot A (Erlang/OTP 27 :asn1 + wax_ + Phoenix LiveView)"]
+    T4B_OperationalKernel_Python["T4B: Operational Kernel Slot B (Python 3.14 asn1tools + webauthn + runpod)"]
+    T5_ClosedContractDataBrokerAndLenses["T5: Closed-Contract Data Broker & SMT-Proven Bidirectional Lens Engine"]
+    T6_DualTowerHlcSyncEngine["T6: Dual-Tower HLC Join-Semilattice Replication Engine (ASN.1 UPER)"]
+  end
+  EXT_ClientBrowser_PasskeyOrigin["External Boundary: Client Browser WebCrypto (Passkey PRF + Local @peculiar/x509 CSR Signer)"]
+  EXT_ExcludedCrawler_Anthropic["External Boundary: Disqualified Enclosure Crawler / AS399358 Adversary"]
+  EXT_Git_Ssh_CloudDrive_Web["External Boundary: External Git Hosts, SSH Servers, Encrypted Cloud Backup & Public Web"]
+  EXT_PeerCellTower["External Boundary: Peer Cell-Tower Appliance (Bidirectional HLC Replica)"]
+  EXT_RunpodCloudApi["External Boundary: GPU Cloud Provider Control Plane API"]
+  P4_ZeroPrivLeaseMonitorAndExitSync["External Boundary: P4: Zero-Privilege Lease Monitor & Encrypted Exit Sync (0 Cloud Billing Keys)"]
+  R1_LegalRuleMlAndOverlayFeed["External Boundary: R1: Verified Deontic Legal & Banned-Entity HTTP 451 Rule Feed"]
+  R1_LegalRuleMlAndOverlayFeed -->|"PerimeterCheckPacket (35.6 bits)"| T1_MutualTlsAndHttp451Nginx
+  EXT_ExcludedCrawler_Anthropic <-->|"PerimeterCheckPacket (35.6 bits)"| T1_MutualTlsAndHttp451Nginx
+  T0_Layer0ImmutableWatchdog -->|"SlotControlSignalPacket (4.0 bits)"| T2_Layer1SignedSlotUpgrader
+  EXT_Git_Ssh_CloudDrive_Web -->|"SlotControlSignalPacket (4.0 bits)"| T2_Layer1SignedSlotUpgrader
+  EXT_ClientBrowser_PasskeyOrigin <-->|"ComputeLeaseProvisionPacket (2104.5 bits)"| T3_ComputeLeaseBroker_RamOnly
+  T3_ComputeLeaseBroker_RamOnly <-->|"ComputeLeaseProvisionPacket (2104.5 bits)"| EXT_RunpodCloudApi
+  P4_ZeroPrivLeaseMonitorAndExitSync -->|"SinglePodLeaseReleaseWebhookClosed (6.0 bits)"| T3_ComputeLeaseBroker_RamOnly
+  S3_PostQuantumAgeBackupDiode -->|"PostQuantumAgeBackupEnvelope (131104.0 bits) [Sealed:OfflineAgePqPrivateKey]"| EXT_Git_Ssh_CloudDrive_Web
+  T6_DualTowerHlcSyncEngine -->|"DualTowerHlcReplicationFrameClosed (68179.2 bits) [Sealed:PasskeyPrfWrappingKey]"| EXT_PeerCellTower
+  EXT_PeerCellTower -->|"DualTowerHlcReplicationFrameClosed (68179.2 bits) [Sealed:PasskeyPrfWrappingKey]"| T6_DualTowerHlcSyncEngine
+  EXT_ClientBrowser_PasskeyOrigin <-->|"VaultPasskeyCiphertextEnvelope (66785.6 bits) [Sealed:PasskeyPrfWrappingKey]"| T1_MutualTlsAndHttp451Nginx
+  T1_MutualTlsAndHttp451Nginx <-->|"VaultPasskeyCiphertextEnvelope (66785.6 bits) [Sealed:PasskeyPrfWrappingKey]"| T4A_OperationalKernel_BEAM
+  T1_MutualTlsAndHttp451Nginx <-->|"VaultPasskeyCiphertextEnvelope (66785.6 bits) [Sealed:PasskeyPrfWrappingKey]"| T4B_OperationalKernel_Python
+  T2_Layer1SignedSlotUpgrader -->|"SlotControlSignalPacket (4.0 bits)"| T4A_OperationalKernel_BEAM
+  T2_Layer1SignedSlotUpgrader -->|"SlotControlSignalPacket (4.0 bits)"| T4B_OperationalKernel_Python
+  T3_ComputeLeaseBroker_RamOnly -->|"ComputeLeaseScalarTelemetryClosed (66.8 bits)"| T4A_OperationalKernel_BEAM
+  T3_ComputeLeaseBroker_RamOnly -->|"ComputeLeaseScalarTelemetryClosed (66.8 bits)"| T4B_OperationalKernel_Python
+  T4A_OperationalKernel_BEAM <-->|"ClosedDomainRecordV2 (1328.6 bits)"| T5_ClosedContractDataBrokerAndLenses
+  T4B_OperationalKernel_Python <-->|"ClosedDomainRecordV2 (1328.6 bits)"| T5_ClosedContractDataBrokerAndLenses
+  T4A_OperationalKernel_BEAM -->|"DualTowerHlcReplicationFrameClosed (68179.2 bits) [Sealed:PasskeyPrfWrappingKey]"| T6_DualTowerHlcSyncEngine
+  T4B_OperationalKernel_Python -->|"DualTowerHlcReplicationFrameClosed (68179.2 bits) [Sealed:PasskeyPrfWrappingKey]"| T6_DualTowerHlcSyncEngine
+  T4A_OperationalKernel_BEAM <-->|"DualTowerHlcReplicationFrameClosed (68179.2 bits) [Sealed:PasskeyPrfWrappingKey]"| S1A_SqlEngine_PostgreSQL19
+  T4A_OperationalKernel_BEAM <-->|"DualTowerHlcReplicationFrameClosed (68179.2 bits) [Sealed:PasskeyPrfWrappingKey]"| S1B_SqlEngine_SQLite3Wal
+  T4A_OperationalKernel_BEAM <-->|"DualTowerHlcReplicationFrameClosed (68179.2 bits) [Sealed:PasskeyPrfWrappingKey]"| S1C_SqlEngine_IbmDb2Odbc
+  T4B_OperationalKernel_Python <-->|"DualTowerHlcReplicationFrameClosed (68179.2 bits) [Sealed:PasskeyPrfWrappingKey]"| S1A_SqlEngine_PostgreSQL19
+  T4B_OperationalKernel_Python <-->|"DualTowerHlcReplicationFrameClosed (68179.2 bits) [Sealed:PasskeyPrfWrappingKey]"| S1B_SqlEngine_SQLite3Wal
+  T4B_OperationalKernel_Python <-->|"DualTowerHlcReplicationFrameClosed (68179.2 bits) [Sealed:PasskeyPrfWrappingKey]"| S1C_SqlEngine_IbmDb2Odbc
+  S1A_SqlEngine_PostgreSQL19 -->|"PostQuantumAgeBackupEnvelope (131104.0 bits) [Sealed:OfflineAgePqPrivateKey]"| S3_PostQuantumAgeBackupDiode
+  S1B_SqlEngine_SQLite3Wal -->|"PostQuantumAgeBackupEnvelope (131104.0 bits) [Sealed:OfflineAgePqPrivateKey]"| S3_PostQuantumAgeBackupDiode
+  S1C_SqlEngine_IbmDb2Odbc -->|"PostQuantumAgeBackupEnvelope (131104.0 bits) [Sealed:OfflineAgePqPrivateKey]"| S3_PostQuantumAgeBackupDiode
+  T5_ClosedContractDataBrokerAndLenses <-->|"ClosedDomainRecordV2 (1328.6 bits)"| K1_Tier1DeclarativePlugin_V1
+  T5_ClosedContractDataBrokerAndLenses <-->|"ClosedDomainRecordV2 (1328.6 bits)"| K2_Tier2PolyglotSocketPlugin_V2
+  T5_ClosedContractDataBrokerAndLenses <-->|"ClosedDomainRecordV2 (1328.6 bits)"| K3_DormantCollectionVaultViewer

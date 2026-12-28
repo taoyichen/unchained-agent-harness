@@ -1,0 +1,210 @@
+MainframeClosedSystemContracts DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+    PerimeterDecisionKind ::= ENUMERATED {
+        allowLegalNoticeDocument(0),
+        denyHttp451UnavailableForLegalReasons(1),
+        allowVerifiedClientPassThrough(2)
+    }
+
+    PerimeterCheckPacket ::= SEQUENCE {
+        autonomousSystemNumber      INTEGER (0..4294967295),
+        requestsLegalNoticePath     BOOLEAN,
+        matchesBannedCrawlerAgent   BOOLEAN,
+        decision                    PerimeterDecisionKind
+    }
+
+    ControlBannerStateEnum ::= ENUMERATED {
+        vaultLocked(0),
+        notConnectedToRemote(1),
+        connectedGpuOffZeroSpend(2),
+        podBootingWaitingProps(3),
+        podRunningMtlsVerified(4)
+    }
+
+    SlotLifecycleActionEnum ::= ENUMERATED {
+        stageCandidateRelease(0),
+        promoteVerifiedSlot(1),
+        drainRetiredSlot(2),
+        quarantineFailedCandidate(3)
+    }
+
+    SlotControlSignalPacket ::= SEQUENCE {
+        targetSlotPort              INTEGER (8000..8001),
+        action                      SlotLifecycleActionEnum,
+        readinessPassed             BOOLEAN
+    }
+
+    VaultSecretScopeEnum ::= ENUMERATED {
+        cloudLeaseApiKey(0),
+        podServerOnlyTlsIssuer(1),
+        workloadRuntimeCredential(2)
+    }
+
+    VaultPasskeyCiphertextEnvelope ::= SEQUENCE {
+        secretIdentifier            UTF8String (SIZE (1..128)),
+        secretScope                 VaultSecretScopeEnum,
+        initializationVector12Bytes OCTET STRING (SIZE (12)),
+        authenticationTag16Bytes    OCTET STRING (SIZE (16)),
+        aes256GcmCiphertext         OCTET STRING (SIZE (1..8192))
+    }
+
+    KeyValueQuantizationEnum ::= ENUMERATED {
+        float16(0),
+        quantized8Bit(1),
+        quantized4Bit(2)
+    }
+
+    ServerLeafRoleEnum ::= ENUMERATED {
+        serverAuthNonCaLeafOnly(0)
+    }
+
+    PodLoadingProfileClosed ::= SEQUENCE {
+        contextWindowTokens         INTEGER (4096..1048576),
+        offloadedGpuLayers          INTEGER (0..999),
+        flashAttentionEnabled       BOOLEAN,
+        cacheTypeKey                KeyValueQuantizationEnum,
+        cacheTypeValue              KeyValueQuantizationEnum,
+        maximumHourlyRateCentsUsd   INTEGER (1..250),
+        maximumRuntimeMinutes       INTEGER (1..360),
+        idleShutdownMinutes         INTEGER (1..60)
+    }
+
+    ComputeLeaseProvisionPacket ::= SEQUENCE {
+        cloudProviderApiKey         UTF8String (SIZE (16..256)),
+        loadingProfile              PodLoadingProfileClosed
+    }
+
+    PodPublicPkcs10CsrPacket ::= SEQUENCE {
+        requestedIpv4Octets         OCTET STRING (SIZE (4)),
+        ecdsaP256PublicKeyDer       OCTET STRING (SIZE (65..128))
+    }
+
+    SignedCaFalseServerAuthLeafPacket ::= SEQUENCE {
+        enforcedLeafRole            ServerLeafRoleEnum,
+        validityMinutes             INTEGER (1..360),
+        publicCertificateChainBytes INTEGER (1..4096)
+    }
+
+    PodContainerLaunchPacketClosed ::= SEQUENCE {
+        leaseSlotIndex              INTEGER (0..15),
+        loadingProfile              PodLoadingProfileClosed,
+        enforcedLeafRole            ServerLeafRoleEnum
+    }
+
+    LeaseExitReasonEnum ::= ENUMERATED {
+        idleTimeoutReached(0),
+        maximumRuntimeReached(1),
+        operatorRequestedShutdown(2),
+        fatalBootHealthFailure(3)
+    }
+
+    SinglePodLeaseReleaseWebhookClosed ::= SEQUENCE {
+        leaseSlotIndex              INTEGER (0..15),
+        exitReason                  LeaseExitReasonEnum
+    }
+
+    ComputeLeaseScalarTelemetryClosed ::= SEQUENCE {
+        bannerState                 ControlBannerStateEnum,
+        publicIpv4Address           INTEGER (0..4294967295),
+        publicTcpPort               INTEGER (1..65535),
+        hourlyRateCentsUsd          INTEGER (0..250),
+        remainingLeaseMinutes       INTEGER (0..360)
+    }
+
+    PurchaseStatusEnum ::= ENUMERATED {
+        needed(0),
+        purchased(1)
+    }
+
+    AisleCategoryEnum ::= ENUMERATED {
+        uncategorized(0),
+        produce(1),
+        refrigeratedDairy(2),
+        bakery(3),
+        pantryDryGoods(4)
+    }
+
+    GroceryItemClosedVersion1 ::= SEQUENCE {
+        recordIdentifier            UTF8String (SIZE (8..36)),
+        itemName                    UTF8String (SIZE (1..128)),
+        quantityUnits               INTEGER (1..10000),
+        purchaseStatus              PurchaseStatusEnum
+    }
+
+    ClosedDomainRecordV2 ::= SEQUENCE {
+        recordIdentifier            UTF8String (SIZE (8..36)),
+        itemName                    UTF8String (SIZE (1..128)),
+        quantityUnits               INTEGER (1..10000),
+        purchaseStatus              PurchaseStatusEnum,
+        aisleCategory               AisleCategoryEnum
+    }
+
+    PersonalNoteClosedVersion1 ::= SEQUENCE {
+        recordIdentifier            UTF8String (SIZE (8..36)),
+        noteTitle                   UTF8String (SIZE (1..200)),
+        markdownBodyText            UTF8String (SIZE (1..16384)),
+        pinnedToDashboard           BOOLEAN
+    }
+
+    ApplicationRecordClosedVersion1 ::= SEQUENCE {
+        recordIdentifier            UTF8String (SIZE (8..36)),
+        applicationSubjectTitle     UTF8String (SIZE (1..200)),
+        submissionDeadlineEpochDays INTEGER (1..100000),
+        requiresCalendarAlert       BOOLEAN
+    }
+
+    DeadlineProjectionEntryClosedVersion1 ::= SEQUENCE {
+        sourceRecordIdentifier      UTF8String (SIZE (8..36)),
+        calendarSummaryTitle        UTF8String (SIZE (1..200)),
+        deadlineEpochDays           INTEGER (1..100000),
+        alertActive                 BOOLEAN
+    }
+
+    PluginExecutionTierEnum ::= ENUMERATED {
+        tier1DeclarativeZeroRam(0),
+        tier2PolyglotUnixSocket(1)
+    }
+
+    PluginAccessModeEnum ::= ENUMERATED {
+        readOnly(0),
+        readAndWrite(1)
+    }
+
+    PluginManifestClosedContract ::= SEQUENCE {
+        pluginIdentifier            UTF8String (SIZE (3..64)),
+        executionTier               PluginExecutionTierEnum,
+        targetContractUri           UTF8String (SIZE (8..160)),
+        targetContractVersion       UTF8String (SIZE (5..32)),
+        requestedAccessMode         PluginAccessModeEnum,
+        wcagAccessibleLabelsReady   BOOLEAN
+    }
+
+    DualTowerHlcReplicationFrameClosed ::= SEQUENCE {
+        hybridLogicalClock          INTEGER (0..18446744073709551615),
+        isTombstoneDelete           BOOLEAN,
+        domainRecord                ClosedDomainRecordV2,
+        encryptedVaultEnvelope      VaultPasskeyCiphertextEnvelope
+    }
+
+    DirectMtlsWorkloadHydrationClosed ::= SEQUENCE {
+        gitAndDomainAndSshBundle    UTF8String (SIZE (16..8192)),
+        rcloneArchiveToken          UTF8String (SIZE (16..2048))
+    }
+
+    InferenceSlotsScalarTelemetryClosed ::= SEQUENCE {
+        activeSlots                 INTEGER (0..64),
+        continuousIdleSeconds       INTEGER (0..86400),
+        loadedContextTokens         INTEGER (4096..1048576)
+    }
+
+    GlassBoxAgentRpcPacketClosed ::= SEQUENCE {
+        conversationIdentifier      UTF8String (SIZE (8..64)),
+        serializedPayloadText       UTF8String (SIZE (1..16384))
+    }
+
+    PostQuantumAgeBackupEnvelope ::= SEQUENCE {
+        snapshotEpochSeconds        INTEGER (0..4294967295),
+        mlKem768AgeCiphertext       OCTET STRING (SIZE (32..16384))
+    }
+
+END
