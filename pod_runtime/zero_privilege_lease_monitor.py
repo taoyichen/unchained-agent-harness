@@ -67,7 +67,12 @@ class ZeroPrivilegePodLeaseMonitor:
             launch_packet_der_bytes,
         )
         self.lease_slot_index = int(self.launch_packet["leaseSlotIndex"])
-        self.loading_profile = dict(self.launch_packet["loadingProfile"])
+        self.loading_profile = dict(
+            self.der_codec.decode_with_canonical_bijection(
+                "PodLoadingProfileClosed",
+                bytes(self.launch_packet["loadingProfileDer"]),
+            )
+        )
         self.hmac_secret = single_pod_release_hmac_secret
 
     def evaluate_slots_telemetry_and_timers(

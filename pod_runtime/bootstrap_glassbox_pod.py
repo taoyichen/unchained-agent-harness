@@ -40,7 +40,12 @@ def build_llama_server_command_from_closed_launch_der(
         "PodContainerLaunchPacketClosed",
         launch_packet_der_bytes,
     )
-    profile: dict[str, Any] = launch_packet["loadingProfile"]
+    profile: dict[str, Any] = dict(
+        der_codec.decode_with_canonical_bijection(
+            "PodLoadingProfileClosed",
+            bytes(launch_packet["loadingProfileDer"]),
+        )
+    )
     context_tokens = int(profile["contextWindowTokens"])
     gpu_layers = int(profile["offloadedGpuLayers"])
     flash_attn = "on" if profile["flashAttentionEnabled"] else "off"

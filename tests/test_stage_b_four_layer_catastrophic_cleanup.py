@@ -149,11 +149,12 @@ def test_layer2_and_layer3_zero_master_key_webhook_and_external_deadman_cutoff(t
     )
     assert disconnected_telemetry["bannerState"] == "notConnectedToRemote"
 
+    profile_der = der_codec.encode_canonical("PodLoadingProfileClosed", _sample_loading_profile())
     provision_der = der_codec.encode_canonical(
         "ComputeLeaseProvisionPacket",
         {
             "cloudProviderApiKey": "placeholder_" * 2,
-            "loadingProfile": _sample_loading_profile(),
+            "loadingProfileDer": profile_der,
         },
     )
     slot_index, launch_packet_der, release_hmac_secret = broker.provision_compute_lease(

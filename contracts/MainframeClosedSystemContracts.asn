@@ -71,7 +71,7 @@ MainframeClosedSystemContracts DEFINITIONS AUTOMATIC TAGS ::= BEGIN
 
     ComputeLeaseProvisionPacket ::= SEQUENCE {
         cloudProviderApiKey         UTF8String (SIZE (16..256)),
-        loadingProfile              PodLoadingProfileClosed
+        loadingProfileDer           OCTET STRING (SIZE (1..2048))
     }
 
     PodPublicPkcs10CsrPacket ::= SEQUENCE {
@@ -87,7 +87,7 @@ MainframeClosedSystemContracts DEFINITIONS AUTOMATIC TAGS ::= BEGIN
 
     PodContainerLaunchPacketClosed ::= SEQUENCE {
         leaseSlotIndex              INTEGER (0..15),
-        loadingProfile              PodLoadingProfileClosed,
+        loadingProfileDer           OCTET STRING (SIZE (1..2048)),
         enforcedLeafRole            ServerLeafRoleEnum
     }
 
@@ -182,8 +182,8 @@ MainframeClosedSystemContracts DEFINITIONS AUTOMATIC TAGS ::= BEGIN
     DualTowerHlcReplicationFrameClosed ::= SEQUENCE {
         hybridLogicalClock          INTEGER (0..18446744073709551615),
         isTombstoneDelete           BOOLEAN,
-        domainRecord                ClosedDomainRecordV2,
-        encryptedVaultEnvelope      VaultPasskeyCiphertextEnvelope
+        domainRecordDer             OCTET STRING (SIZE (0..4096)),
+        encryptedVaultEnvelopeDer   OCTET STRING (SIZE (0..8300))
     }
 
     DirectMtlsWorkloadHydrationClosed ::= SEQUENCE {
